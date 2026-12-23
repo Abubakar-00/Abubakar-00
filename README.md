@@ -1,6 +1,6 @@
 <br clear="both">
 
-<h2 align="center">AI Infrastructure | GenAI | MLOps</h2>
+<h2 align="center">AI Engineer | Real-Time AI | GenAI | MLOps</h2>
 
 ###
 
@@ -85,13 +85,12 @@
 
 ### 👋 About me
 
-I build the platforms that take AI from a notebook to real users on GPUs.
+I build and run AI systems that serve real users on GPUs: real-time avatars, LLM apps and agents, and the platforms under them.
 
-- ☁️ **Self-service AI cloud on your own cluster:** the customer brings Kubernetes, we install the whole platform, and it works like AWS or Run:ai.
-  Universities get notebooks and GPU quotas. Businesses deploy models from a model store and sell them to their own customers. Everything is one click.
-- 📚 **AI Teacher:** managed pipelines that extract textbook content, embed it and serve it from Qdrant.
-- 🗣️ **Real-time talking avatars:** **42 concurrent users at 25 fps** on one GPU at ~90% SM utilization, with session-aware autoscaling so nobody gets dropped mid-session.
-- 🔁 **Before that:** 13 continuous-learning Kubeflow pipelines and a KServe migration that gave +40% throughput and GPU utilization.
+- 🗣️ **Real-time talking avatars:** about **100 concurrent sessions at 25 fps on one RTX 5090** (720x404, typical load), with session-aware autoscaling so nobody gets dropped mid-session. There is also a CPU-only version for extra load.
+- 📚 **AI teaching platform:** the core AI infrastructure for a government education project, now in production. It includes RAG, agents, and a pipeline that turns Urdu and English textbooks into searchable content.
+- ☁️ **Self-service AI platform:** one-click deployment of LLMs, vision models and notebooks on the customer's own Kubernetes cluster, with GPU quotas, access control, audit logs and alerting.
+- 🔁 **MLOps:** 13 continuous-learning Kubeflow pipelines and a KServe migration that gave +40% throughput and GPU utilization.
 
 🎓 BS Artificial Intelligence, Gold Medalist · built Stable Diffusion from scratch, just to understand how it works.
 
